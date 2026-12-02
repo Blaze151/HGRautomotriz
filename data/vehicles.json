@@ -5350,16 +5350,16 @@
         "tecnico": "Marco",
         "tiempo_entrega_aprox": "",
         "fecha_inicio": "2026-12-02",
-        "estado": "recibido",
+        "estado": "diagnostico",
         "actualizado": "2026-12-02",
         "pago": {
           "estado": "no_pagado",
           "metodo": null
         },
         "orden_recepcion": {
-          "enviado": false,
+          "enviado": true,
           "aceptado": false,
-          "fecha_envio": null,
+          "fecha_envio": "2026-12-02",
           "fecha_aceptado": null,
           "inventario": {
             "exteriores": {
@@ -5382,7 +5382,8 @@
             },
             "gasolina": 50,
             "danos_notas": "Daños estéticos marcados en fotografías de ingreso"
-          }
+          },
+          "pdf_path": "uploads/A22/20261202-110116-informe-recepcion.pdf"
         },
         "cotizacion": {
           "enviado": false,
@@ -5406,7 +5407,8 @@
           "pdf_path": null
         },
         "fechas_etapa": {
-          "recibido": "2026-12-02T16:52:07.068Z"
+          "recibido": "2026-12-02T16:52:07.068Z",
+          "diagnostico": "2026-12-02T17:01:43.173Z"
         },
         "adjuntos": {
           "recibido": {
