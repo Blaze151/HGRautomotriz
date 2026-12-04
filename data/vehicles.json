@@ -5443,7 +5443,14 @@
             "documentos": []
           },
           "diagnostico": {
-            "fotos": [],
+            "fotos": [
+              "uploads/A22/20261204-163643-diagnostico-0-56884.jpg",
+              "uploads/A22/20261204-163646-diagnostico-1-56886.jpg",
+              "uploads/A22/20261204-163649-diagnostico-2-56887.jpg",
+              "uploads/A22/20261204-163651-diagnostico-3-56888.jpg",
+              "uploads/A22/20261204-163653-diagnostico-4-56889.jpg",
+              "uploads/A22/20261204-163656-diagnostico-5-56890.jpg"
+            ],
             "documentos": []
           },
           "en_proceso": {
