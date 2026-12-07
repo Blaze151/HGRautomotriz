@@ -5391,13 +5391,38 @@
           "pdf_path": null,
           "items": [
             {
-              "concepto": "",
+              "concepto": "Rectificación en vibración de suspensión delantera removiendo flecha rectificando con tornero instalación y servicio en suspensión lado izquierdo chofer",
               "cantidad": 1,
-              "costo_unitario": null
+              "costo_unitario": 6200
+            },
+            {
+              "concepto": "Igualado y pintura en polvera lado izquierdo delantera",
+              "cantidad": 1,
+              "costo_unitario": 1500
+            },
+            {
+              "concepto": "Igualado y pintura en cubre llave chapa lado chofer",
+              "cantidad": 1,
+              "costo_unitario": 0
+            },
+            {
+              "concepto": "Instalación de plásticos en poleras llantas cuatro lados",
+              "cantidad": 1,
+              "costo_unitario": 0
+            },
+            {
+              "concepto": "Reparación de facia delantera lado izquierdo chofer",
+              "cantidad": 1,
+              "costo_unitario": 1500
+            },
+            {
+              "concepto": "Lavado completo exterior del vehículo",
+              "cantidad": 1,
+              "costo_unitario": 0
             }
           ],
-          "incluir_iva": true,
-          "observaciones": "",
+          "incluir_iva": false,
+          "observaciones": "La flecha del lado izquierdo chofer se mandó contornero para rectificación milimétrica. \nSe engrasó triceta y tazón. \nSe le dio mantenimiento y ajuste a toda la suspensión delantera. \nQueda pendiente revisión de frenos e igualado y pintura en esquina de cofre lado izquierdo donde colinda con la polvera izquierda.",
           "aceptado": false,
           "fecha_aceptado": null
         },
