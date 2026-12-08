@@ -5386,9 +5386,9 @@
           "pdf_path": "uploads/A22/20261202-110116-informe-recepcion.pdf"
         },
         "cotizacion": {
-          "enviado": false,
-          "fecha_envio": null,
-          "pdf_path": null,
+          "enviado": true,
+          "fecha_envio": "2026-12-08",
+          "pdf_path": "uploads/A22/20261208-130503-cotizacion.pdf",
           "items": [
             {
               "concepto": "Rectificación en vibración de suspensión delantera removiendo flecha rectificando con tornero instalación y servicio en suspensión lado izquierdo chofer",
@@ -5419,6 +5419,16 @@
               "concepto": "Lavado completo exterior del vehículo",
               "cantidad": 1,
               "costo_unitario": 0
+            },
+            {
+              "concepto": "Servicio de mantenimiento de tazón, flecha y triceta lado derecho. Incluye Cubrepolvo nuevo",
+              "cantidad": 1,
+              "costo_unitario": 3200
+            },
+            {
+              "concepto": "Pintura en cofre completo",
+              "cantidad": 1,
+              "costo_unitario": 1500
             }
           ],
           "incluir_iva": false,
