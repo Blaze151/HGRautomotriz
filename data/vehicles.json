@@ -5560,7 +5560,7 @@
         "tecnico": "",
         "tiempo_entrega_aprox": "3 dias",
         "fecha_inicio": "2026-12-09",
-        "estado": "recibido",
+        "estado": "diagnostico",
         "actualizado": "2026-12-09",
         "pago": {
           "estado": "no_pagado",
@@ -5616,7 +5616,8 @@
           "pdf_path": null
         },
         "fechas_etapa": {
-          "recibido": "2026-12-09T00:05:40.017Z"
+          "recibido": "2026-12-09T00:05:40.017Z",
+          "diagnostico": "2026-12-09T00:07:21.090Z"
         },
         "adjuntos": {
           "recibido": {
