@@ -5597,7 +5597,7 @@
         "cotizacion": {
           "enviado": true,
           "fecha_envio": "2026-12-09",
-          "pdf_path": "uploads/A23/20261208-180853-cotizacion.pdf",
+          "pdf_path": "uploads/A23/20261208-181141-cotizacion.pdf",
           "items": [
             {
               "concepto": "Bomba de embrague nueva con aditamentos y ligas",
@@ -5615,7 +5615,7 @@
               "costo_unitario": 1000
             }
           ],
-          "incluir_iva": false,
+          "incluir_iva": true,
           "observaciones": "",
           "aceptado": false,
           "fecha_aceptado": null
