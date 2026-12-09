@@ -5595,17 +5595,27 @@
           }
         },
         "cotizacion": {
-          "enviado": false,
-          "fecha_envio": null,
-          "pdf_path": null,
+          "enviado": true,
+          "fecha_envio": "2026-12-09",
+          "pdf_path": "uploads/A23/20261208-180853-cotizacion.pdf",
           "items": [
             {
-              "concepto": "",
+              "concepto": "Bomba de embrague nueva con aditamentos y ligas",
               "cantidad": 1,
-              "costo_unitario": null
+              "costo_unitario": 4700
+            },
+            {
+              "concepto": "Líquido especial para sistema de embrague",
+              "cantidad": 1,
+              "costo_unitario": 600
+            },
+            {
+              "concepto": "Mano de obra",
+              "cantidad": 1,
+              "costo_unitario": 1000
             }
           ],
-          "incluir_iva": true,
+          "incluir_iva": false,
           "observaciones": "",
           "aceptado": false,
           "fecha_aceptado": null
