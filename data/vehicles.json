@@ -5549,11 +5549,118 @@
         "filtro_aire": "",
         "filtro_aceite": ""
       },
-      "servicio_actual": null,
+      "servicio_actual": {
+        "id": "svc_1796774740016",
+        "folio": "A042",
+        "tipo": "Falla en el sistema de embrague",
+        "descripcion": "El pedal de clutch se queda accionado y no permite meter ninguna de los velocidades",
+        "nota_interna": "",
+        "km": null,
+        "costo": 6200,
+        "tecnico": "",
+        "tiempo_entrega_aprox": "3 dias",
+        "fecha_inicio": "2026-12-09",
+        "estado": "recibido",
+        "actualizado": "2026-12-09",
+        "pago": {
+          "estado": "no_pagado",
+          "metodo": null
+        },
+        "orden_recepcion": {
+          "enviado": false,
+          "aceptado": false,
+          "fecha_envio": null,
+          "fecha_aceptado": null,
+          "inventario": {
+            "exteriores": {
+              "antena": "no",
+              "espejo_lateral": "no",
+              "cristales": "no",
+              "emblema": "no",
+              "tapon_ruedas": "no",
+              "molduras_completas": "no",
+              "tapon_gasolina": "no"
+            },
+            "accesorios": {
+              "gato": "no",
+              "maneral_gato": "no",
+              "llave_ruedas": "no",
+              "estuche_herramientas": "no",
+              "triangulo_seguridad": "no",
+              "llanta_refaccion": "no",
+              "extinguidor": "no"
+            },
+            "gasolina": 0,
+            "danos_notas": ""
+          }
+        },
+        "cotizacion": {
+          "enviado": false,
+          "fecha_envio": null,
+          "pdf_path": null,
+          "items": [
+            {
+              "concepto": "",
+              "cantidad": 1,
+              "costo_unitario": null
+            }
+          ],
+          "incluir_iva": true,
+          "observaciones": "",
+          "aceptado": false,
+          "fecha_aceptado": null
+        },
+        "informe_trabajo": {
+          "enviado": false,
+          "fecha_envio": null,
+          "pdf_path": null
+        },
+        "fechas_etapa": {
+          "recibido": "2026-12-09T00:05:40.017Z"
+        },
+        "adjuntos": {
+          "recibido": {
+            "fotos": [
+              "uploads/A23/20261208-180642-recibido-0-68911.jpg",
+              "uploads/A23/20261208-180645-recibido-1-68912.jpg",
+              "uploads/A23/20261208-180648-recibido-2-68913.jpg",
+              "uploads/A23/20261208-180651-recibido-3-68914.jpg",
+              "uploads/A23/20261208-180654-recibido-4-68915.jpg",
+              "uploads/A23/20261208-180656-recibido-5-68916.jpg",
+              "uploads/A23/20261208-180659-recibido-6-68917.jpg",
+              "uploads/A23/20261208-180702-recibido-7-68918.jpg",
+              "uploads/A23/20261208-180705-recibido-8-68919.jpg",
+              "uploads/A23/20261208-180707-recibido-9-68920.jpg"
+            ],
+            "documentos": []
+          },
+          "diagnostico": {
+            "fotos": [],
+            "documentos": []
+          },
+          "en_proceso": {
+            "fotos": [],
+            "documentos": []
+          },
+          "listo": {
+            "fotos": [],
+            "documentos": []
+          },
+          "recogido": {
+            "fotos": [],
+            "documentos": []
+          },
+          "pago": {
+            "fotos": [],
+            "documentos": []
+          }
+        },
+        "mecanicos": []
+      },
       "servicios": []
     }
   },
-  "folio_counter": 41,
+  "folio_counter": 42,
   "mecanicos": [
     {
       "id": "mec_mwij5t3gtuyx",
