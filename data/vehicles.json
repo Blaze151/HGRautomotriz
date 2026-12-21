@@ -5790,9 +5790,9 @@
           "fecha_aceptado": null
         },
         "informe_trabajo": {
-          "enviado": false,
-          "fecha_envio": null,
-          "pdf_path": null
+          "enviado": true,
+          "fecha_envio": "2026-12-21",
+          "pdf_path": "uploads/A24/20261221-151335-informe-trabajo.pdf"
         },
         "fechas_etapa": {
           "recibido": "2026-12-21T18:08:00.000Z"
