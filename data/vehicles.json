@@ -5774,7 +5774,16 @@
         },
         "adjuntos": {
           "recibido": {
-            "fotos": [],
+            "fotos": [
+              "uploads/A24/20261221-143009-recibido-0-99047.jpg",
+              "uploads/A24/20261221-143012-recibido-1-99048.jpg",
+              "uploads/A24/20261221-143015-recibido-2-99050.jpg",
+              "uploads/A24/20261221-143019-recibido-3-99049.jpg",
+              "uploads/A24/20261221-143021-recibido-4-99057.jpg",
+              "uploads/A24/20261221-143024-recibido-5-99056.jpg",
+              "uploads/A24/20261221-143026-recibido-6-99058.jpg",
+              "uploads/A24/20261221-143028-recibido-7-99053.jpg"
+            ],
             "documentos": []
           },
           "diagnostico": {
