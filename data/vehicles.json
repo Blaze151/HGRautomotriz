@@ -5791,7 +5791,11 @@
             "documentos": []
           },
           "en_proceso": {
-            "fotos": [],
+            "fotos": [
+              "uploads/A24/20261221-143131-en_proceso-0-99052.jpg",
+              "uploads/A24/20261221-143139-en_proceso-1-94131.jpg",
+              "uploads/A24/20261221-143146-en_proceso-2-94134.jpg"
+            ],
             "documentos": []
           },
           "listo": {
