@@ -5749,18 +5749,43 @@
           }
         },
         "cotizacion": {
-          "enviado": false,
-          "fecha_envio": null,
-          "pdf_path": null,
+          "enviado": true,
+          "fecha_envio": "2026-12-21",
+          "pdf_path": "uploads/A24/20261221-143939-cotizacion.pdf",
           "items": [
             {
-              "concepto": "",
+              "concepto": "Retapizado de asientos delanteros",
               "cantidad": 1,
-              "costo_unitario": null
+              "costo_unitario": 3500
+            },
+            {
+              "concepto": "Limpieza de interiores, alfombra",
+              "cantidad": 1,
+              "costo_unitario": 500
+            },
+            {
+              "concepto": "Instalación de estereo nuevo pantalla 10",
+              "cantidad": 1,
+              "costo_unitario": 4500
+            },
+            {
+              "concepto": "Pulida general de Carrocería",
+              "cantidad": 1,
+              "costo_unitario": 2500
+            },
+            {
+              "concepto": "Limpieza general y motor",
+              "cantidad": 1,
+              "costo_unitario": 0
+            },
+            {
+              "concepto": "Descuento Estereo",
+              "cantidad": 1,
+              "costo_unitario": -2250
             }
           ],
           "incluir_iva": true,
-          "observaciones": "",
+          "observaciones": "Se aplicó un 50% de descuento en concepto de Estereo.",
           "aceptado": false,
           "fecha_aceptado": null
         },
